@@ -1,0 +1,45 @@
+name: smart_crop_guard
+description: A new Flutter project for plant disease detection.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # For picking images from gallery or camera
+  image_picker: ^1.0.4
+
+  # For live camera feed (optional for now, but good to have)
+  camera: ^0.10.5+5
+
+  # The core package for running TFLite models
+  tflite_flutter: ^0.10.4
+
+  # For accessing native platform features and paths
+  path_provider: ^2.0.11
+
+  # For advanced image processing
+  image: ^4.1.3
+
+  # Icons
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/model.tflite
+    - assets/labels.txt
